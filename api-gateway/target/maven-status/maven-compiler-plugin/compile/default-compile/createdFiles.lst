@@ -1,0 +1,6 @@
+com/uber/gateway/handler/FallbackHandler.class
+com/uber/gateway/filter/JwtAuthFilter.class
+com/uber/gateway/config/GatewayRoutesConfig.class
+com/uber/gateway/config/JwtUtil.class
+com/uber/gateway/filter/RateLimitFilter.class
+com/uber/gateway/ApiGatewayApplication.class
